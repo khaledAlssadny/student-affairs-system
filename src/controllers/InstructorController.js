@@ -23,31 +23,6 @@ export default class InstructorController {
   }
 
   // Load instructors from service
-  // async loadInstructors() {
-  //   try {
-  //     this.view.showLoading();
-
-  //     // Get total count first
-  //     this.totalCount = await this.service.getCount();
-
-  //     // Get instructors for current page
-  //     const instructors = await this.service.getAll(
-  //       this.currentPage,
-  //       10,
-  //       this.searchQuery,
-  //     );
-
-  //     // Render the view
-  //     this.view.render(instructors, this.currentPage, this.totalCount);
-
-  //     // Re-attach event listeners after rendering
-  //     this.attachEventListeners();
-  //   } catch (error) {
-  //     this.view.showError("Failed to load instructors");
-  //     console.error(error);
-  //   }
-  // }
-  // Load instructors from service
   async loadInstructors() {
     try {
       this.view.showLoading();
