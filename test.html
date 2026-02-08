@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Test Views</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="app-content"></div>
+    </div>
+
+    <script type="module">
+      import InstructorView from "./src/views/InstructorView.js";
+      import EmployeeView from "./src/views/EmployeeView.js";
+      import InstructorService from "./src/services/InstructorService.js";
+
+      // Test Instructor View
+      const instructorView = new InstructorView("app-content");
+      const instructorService = new InstructorService();
+
+      instructorView.showLoading();
+
+      instructorService.getAll(1, 10).then((instructors) => {
+        instructorView.render(instructors, 1, 3);
+      });
+
+      // Test form after 2 seconds
+      setTimeout(() => {
+        instructorView.renderForm();
+      }, 2000);
+    </script>
+  </body>
+</html>

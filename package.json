@@ -1,0 +1,21 @@
+{
+  "name": "students-affairs-system",
+  "version": "1.0.0",
+  "description": "Students Affairs Management System",
+  "main": "index.js",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000",
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "type": "module",
+  "keywords": [
+    "students",
+    "affairs",
+    "management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
